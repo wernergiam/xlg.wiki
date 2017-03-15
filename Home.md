@@ -5,7 +5,7 @@ We will be presenting a few component which can be use to tackle some of the cha
 For a start, let's kick off with the Pagination component.
 
 # Premise
-In many of the application development, especially web or web services, projecting data piece-wise from a DB is almost a mandatory technical challenge that all developers will need to address. Under normal circumstances the developer are left alone to overcome it which result in some nasty code. The Pagination component depict here is tested against spring framework and with some tweet it should be able to work in other environment.
+In many of the application development, especially web or web services, projecting data piece-wise from a DB is almost a mandatory technical challenge that all developers will need to address. Under normal circumstances the developer are left alone to overcome it which result in some nasty code. The Pagination component depict here is tested against spring framework and with some tweak it should be able to work in other environment.
 
 
 Pagination is about projecting data piece-wise so that we will not be extracting too much data from the db or other data store other than needed. Just imagine a use case to get all employees resulted in a 1 millions record being fetch from the db and stream via json to the web browser for the user to view. Any system encountering such a request will face difficulty attending to other request. 
